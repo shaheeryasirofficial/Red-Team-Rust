@@ -1,4 +1,3 @@
-
 <h1 align="center">🛡️ Red-Team-Rust</h1>
 
 <p align="center">
@@ -6,13 +5,27 @@
   <strong>Red Team Tooling • Malware Development • Systems Programming • Rust Fundamentals</strong>
 </p>
 
-All content is compiled into a single PDF for easy offline reading and learning.
-
-If this project helps you — please **Star ⭐** and **Fork 🍴** it!
+<p align="center">
+  Learn Rust with a cybersecurity mindset — safely and responsibly.
+</p>
 
 ---
 
-### ✨ What's Inside the PDF (so far)
+## 📘 Table of Contents
+
+- [What's Inside](#-whats-inside-the-pdf-so-far)
+- [Download](#-download-the-notes)
+- [Prerequisites](#-prerequisites)
+- [How to Use](#-how-to-use-these-notes)
+- [Cybersecurity Context](#-cybersecurity-context-why-rust-matters)
+- [Purpose](#-purpose-of-this-repository)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Support](#-support-the-project)
+
+---
+
+## ✨ What's Inside the PDF (so far)
 
 The current version covers core Rust concepts with clear explanations and code examples:
 
@@ -28,31 +41,115 @@ The current version covers core Rust concepts with clear explanations and code e
 - Dependencies & Cargo.toml  
 - And more…
 
-More advanced red-team and malware-oriented chapters will be added progressively.
-
-### 📥 Download the Notes
-
-[<img src="https://img.shields.io/badge/Download_PDF-red_team_rust_notes.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader" alt="Download PDF">](red_team_rust_notes.pdf)
-
-(Direct link to the PDF file in this repository)
+More advanced red-team and security-oriented chapters will be added progressively.
 
 ---
 
-### 🎯 Purpose of This Repository
+## 📥 Download the Notes
+
+[<img src="https://img.shields.io/badge/Download_PDF-red_team_rust_notes.pdf-blue?style=for-the-badge&logo=adobe-acrobat-reader" alt="Download PDF">](https://github.com/shaheeryasirofficial/Red-Team-Rust/raw/main/red_team_rust_notes.pdf)
+
+> If the download does not work, please check that the file exists in the repository or open an issue.
+
+---
+
+## 📌 Prerequisites
+
+Before using these notes, it is recommended that you have:
+
+- Basic programming knowledge (any language)
+- Familiarity with command-line tools
+- A code editor such as VS Code
+- Willingness to explore systems-level concepts
+
+---
+
+## 📖 How to Use These Notes
+
+To get the most out of this resource:
+
+- Start from the beginning and progress sequentially  
+- Run the Rust examples yourself for hands-on learning  
+- Use alongside official Rust documentation  
+- Revisit sections when studying systems or security concepts  
+- Take notes and experiment with modifications  
+
+---
+
+## 🔐 Cybersecurity Context: Why Rust Matters
+
+Rust is becoming increasingly important in cybersecurity due to its strong guarantees around memory safety and performance.
+
+### 🛡️ Common Vulnerabilities in Low-Level Languages
+
+Traditional systems languages like C and C++ are prone to:
+
+- Buffer overflows  
+- Use-after-free errors  
+- Null pointer dereferencing  
+- Data races in multithreaded environments  
+
+These vulnerabilities are frequently exploited in real-world attacks.
+
+---
+
+### ⚙️ How Rust Improves Security
+
+Rust reduces these risks through:
+
+- Ownership and borrowing system (prevents unsafe memory access)  
+- No null pointers by default  
+- Compile-time checks for data races  
+- Strong and expressive type system  
+
+---
+
+### 🎯 Relevance to Cybersecurity
+
+Rust is useful in both defensive and analytical contexts:
+
+- Building secure and reliable tools  
+- Avoiding crashes in critical systems  
+- Understanding modern malware written in Rust  
+- Supporting reverse engineering and binary analysis  
+- Encouraging safer coding practices  
+
+---
+
+## 🎯 Purpose of This Repository
 
 This project exists to help people who want to:
 
 - Deeply understand the Rust programming language  
-- Build **Red Team tools** in Rust  
-- Write **safer and faster** low-level code  
-- Learn **malware-oriented Rust patterns**  
-- Strengthen systems programming skills  
-
-> Rust is extremely powerful for offensive tooling — these notes make it approachable.
+- Build security-focused tools responsibly  
+- Write safer and faster low-level code  
+- Learn systems programming concepts  
+- Strengthen cybersecurity knowledge through Rust  
 
 ---
 
-### 🧩 License
+## 🤝 Contributing
+
+Contributions are welcome!
+
+You can help by:
+
+- Fixing broken links or errors  
+- Improving explanations  
+- Adding new Rust or cybersecurity topics  
+- Enhancing examples  
+
+### Steps to Contribute
+
+1. Fork the repository  
+2. Create a new branch (`feature-your-change`)  
+3. Commit your changes  
+4. Push to your fork  
+5. Open a Pull Request  
+
+---
+
+## 🧩 License
 
 This project is licensed under the **MIT License** — feel free to use, modify, and distribute.
 
@@ -60,16 +157,16 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 ---
 
-### ⭐ Support the Project
+## ⭐ Support the Project
 
 If you find these notes useful:
 
-- ⭐ **Star** this repo  
-- 🍴 **Fork** it  
+- ⭐ Star this repo  
+- 🍴 Fork it  
 - 🛠️ Contribute new topics or improvements  
 
-Every star keeps the red-team fire burning 🔥
+Every contribution helps improve learning for others 🔥
 
 ---
 
-Made with ❤️ (and a little danger ⚡) by [ShaheerYasir](https://github.com/shaheeryasirofficial)
+Made with ❤️ (and a little curiosity ⚡) by [ShaheerYasir](https://github.com/shaheeryasirofficial)
