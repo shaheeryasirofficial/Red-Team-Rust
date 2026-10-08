@@ -1,7 +1,7 @@
 <h1 align="center">Red-Team-Rust</h1>
 
 <p align="center">
-  A structured collection of Rust notes for offensive security — covering language fundamentals through red team tooling and malware development patterns.
+  A structured collection of Rust notes for offensive security  covering language fundamentals through red team tooling and malware development patterns.
 </p>
 
 <p align="center">
@@ -44,25 +44,25 @@ The full write-ups, explanations, and code walkthroughs are published on the blo
 > [Read →](https://top-gun-diary.gitbook.io/blog/rust-series/rust-fundamentals)
 
 **Tooling & Project Structure**
-- Cargo — build system and package manager
-- `Cargo.toml` — project configuration and dependencies
-- `Cargo.lock` — reproducible builds and supply-chain awareness
-- Crates — Rust libraries and how to add them
+- Cargo  build system and package manager
+- `Cargo.toml`  project configuration and dependencies
+- `Cargo.lock`  reproducible builds and supply-chain awareness
+- Crates  Rust libraries and how to add them
 
 **Language Basics**
 - The `main` function and macros (`println!`, `print!`)
 - Escape sequences and output formatting
 - Single-line and multi-line comments
 - Variables and mutability (`let`, `mut`)
-- Scalar data types — integers (`i32`, `u8`, etc.), floats (`f64`), `char`, `bool`
-- String types — `&str` vs owned `String`
+- Scalar data types  integers (`i32`, `u8`, etc.), floats (`f64`), `char`, `bool`
+- String types  `&str` vs owned `String`
 - Constants (`const`)
 - Arithmetic, comparison, logical, and assignment operators
 
 **Control Flow**
 - `if`, `else if`, `else`
 - `if` as an expression
-- `match` — pattern matching and return values
+- `match`  pattern matching and return values
 - `loop`, `while`, `for` loops
 - `break`, `continue`, and returning values from loops
 
@@ -74,19 +74,19 @@ The full write-ups, explanations, and code walkthroughs are published on the blo
 - Shadowing
 
 **Memory Model**
-- Ownership — the three rules
+- Ownership  the three rules
 - Move semantics and copy types
 - Cloning with `.clone()`
 - Borrowing and references (`&`, `&mut`)
 - Mutable reference rules
 
 **Data Structures**
-- Arrays — fixed-size, indexed access, iteration
-- Vectors — dynamic lists, `push`, `pop`, `insert`, `remove`
-- Tuples — mixed-type grouping, destructuring, returning multiple values
-- HashMaps — key-value storage, `insert`, `get`, `remove`, iteration
-- Structs — custom types, field access, mutation
-- Enums — variants, matching, enums with data
+- Arrays  fixed-size, indexed access, iteration
+- Vectors  dynamic lists, `push`, `pop`, `insert`, `remove`
+- Tuples  mixed-type grouping, destructuring, returning multiple values
+- HashMaps  key-value storage, `insert`, `get`, `remove`, iteration
+- Structs  custom types, field access, mutation
+- Enums  variants, matching, enums with data
 
 ---
 
@@ -111,7 +111,7 @@ This project exists for anyone who wants to:
 
 ## Contributing
 
-Contributions are welcome — whether it's fixing a typo, adding a topic, or sharing a better code example. Open a PR or raise an issue.
+Contributions are welcome  whether it's fixing a typo, adding a topic, or sharing a better code example. Open a PR or raise an issue.
 
 ---
 
